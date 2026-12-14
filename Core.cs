@@ -1,10 +1,10 @@
 ﻿using System;
 using System.Linq;
 using HarmonyLib;
+using LabApi.Features;
 using LabApi.Features.Console;
 using LabApi.Loader;
 using LabApi.Loader.Features.Plugins;
-using MEC;
 
 namespace KnowYourCoroutines;
 
@@ -13,21 +13,28 @@ public class Core : Plugin
     public override string Name => "KnowYourCoroutines";
     public override string Description => "Useful commands for debugging coroutines";
     public override string Author => "CosmosZvezdochkin";
-    public override Version Version => new(1, 1, 0);
-    public override Version RequiredApiVersion => new(1, 1, 4);
+    public override Version Version => new(1, 1, 1);
+    public override Version RequiredApiVersion => new(LabApiProperties.CompiledVersion);
     
-    public static Core Singleton;
+    internal static Core Singleton;
 
-    public Config Config;
+    internal Config Config;
     
+    private bool _hasValidConfigs;
     private Harmony _harmony;
     
     public override void Enable()
     {
-        Singleton = this;
+        if (!_hasValidConfigs)
+        {
+            Logger.Error("Invalid config file!");
+            return;
+        }
         
         if (Config.PatchMethods) 
             PatchMethods();
+        
+        Singleton = this;
     }
 
     public override void Disable()
@@ -41,7 +48,7 @@ public class Core : Plugin
     {
         base.LoadConfigs();
 
-        Config = this.LoadConfig<Config>("config.yml");
+        _hasValidConfigs = this.TryLoadConfig("config.yml", out Config);
     }
 
     private void PatchMethods()

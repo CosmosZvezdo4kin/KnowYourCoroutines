@@ -1,4 +1,4 @@
-![](https://i.postimg.cc/Rh9gn8b2/cf34dbb9-1e62-4ba5-b228-5a733648c375.png)
+<img src="./.github/img/know_your_coroutines_logo.png" width="30%">
 
 # KnowYourCoroutines
 This is a simple plugin for LabAPI that adds some useful commands for debugging MEC coroutines, fixes bugs in the MEC library, and allows you to track coroutine exceptions
@@ -6,17 +6,21 @@ This is a simple plugin for LabAPI that adds some useful commands for debugging 
 # Installation
 Put plugin dll from [releases](https://github.com/CosmosZvezdo4kin/KnowYourCoroutines/releases/latest) in `LabAPI/plugins/...`
 
-Put `0Harmony.dll` from [releases](https://github.com/CosmosZvezdo4kin/KnowYourCoroutines/releases/latest) in `LabAPI/dependencies/...`
+Put `0Harmony.dll` version `>= 2.2.0` from [Harmony releases](https://github.com/pardeike/Harmony/releases) or [my releases](https://github.com/CosmosZvezdo4kin/KnowYourCoroutines/releases/latest) (the archive will contain 2 folders; choose the version you need) in `LabAPI/dependencies/...`
+
+> [!WARNING]
+> If you encounter an error related to an incorrect version of `Harmony` when attempting to launch a server with multiple plugins, please use any version of `Harmony` that is `2.2.0` or higher - as required by the other plugins
+
 # Config
 
 The config is located at `LabAPI/configs/.../KnowYourCoroutines/config.yml`
 
-| Config Name                   | Description                                                                                                                                                                  | Default value |
-|-------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| patch_methods                 | Patches some MEC methods to fix bugs and improve error tracking. Without enabling this config, the configs below will not work.                                              | false         |
-| log_coroutine_error           | Enables logging coroutine errors (shows the name of the coroutine and its fields)<br/><br/>![Error Log Example](https://images4.imagebam.com/90/e3/01/ME18MLIO_o.png)        | true          |
-| log_coroutine_exception       | Enables logging coroutine exceptions (the default exception logging system in Unity)<br/><br/>![Exception Log Example](https://images4.imagebam.com/40/76/68/ME18MLCH_o.png) | true          |
-| kill_coroutine_on_exception   | The name speaks for itself                                                                                                                                                   | true          |
+| Config Name                   | Description                                                                                                                     | Default value |
+|-------------------------------|---------------------------------------------------------------------------------------------------------------------------------|---------------|
+| patch_methods                 | Patches some MEC methods to fix bugs and improve error tracking. Without enabling this config, the configs below will not work. | false         |
+| log_coroutine_error           | Enables logging coroutine errors (shows the name of the coroutine and its fields)<br/><br/>                                     | true          |
+| log_coroutine_exception       | Enables logging coroutine exceptions (the default exception logging system in Unity)<br/><br/>                                  | true          |
+| kill_coroutine_on_exception   | The name speaks for itself                                                                                                      | true          |
 
 # Commands
 | Command          | Description                        | Arguments                              | Required Permission |
@@ -43,13 +47,13 @@ The config is located at `LabAPI/configs/.../KnowYourCoroutines/config.yml`
 > 
 > Use `coroutines list <category here>`
 >
-> ![Id Location](https://i.postimg.cc/9QNgNLrq/NVIDIA-Overlay-ym7rzvgkr-B.png)
+> <img src="./.github/img/coroutine_id.png" width="100%">
 
 > **How to find out the name of the coroutine method from the `CancelWith` method ?** 
 > 
 > Use `coroutines list <category here> true`
 > 
-> ![Field Location](https://i.postimg.cc/D0dYjFX2/NVIDIA-Overlay-9-Mz-Eo1a4-X7.png)
+> <img src="./.github/img/coroutine_list.png" width="100%">
 
 > **What is this plugin for ?**
 > 

@@ -39,23 +39,26 @@
         <Reference Include="0Harmony">
           <HintPath>$(EXILED_REFERENCES)\0Harmony.dll</HintPath>
         </Reference>
-        <Reference Include="Assembly-CSharp">
-          <HintPath>$(EXILED_REFERENCES)\Assembly-CSharp.dll</HintPath>
-        </Reference>
-        <Reference Include="Assembly-CSharp-firstpass">
-          <HintPath>$(EXILED_REFERENCES)\Assembly-CSharp-firstpass-publicized.dll</HintPath>
-        </Reference>
         <Reference Include="CommandSystem.Core">
-          <HintPath>$(EXILED_REFERENCES)\CommandSystem.Core.dll</HintPath>
+          <HintPath>$(EXILED_REFERENCES)\15.0\CommandSystem.Core.dll</HintPath>
         </Reference>
-        <Reference Include="LabApi">
-          <HintPath>$(EXILED_REFERENCES)\LabApi.dll</HintPath>
+        <Reference Include="DigitalDust">
+          <HintPath>$(EXILED_REFERENCES)\15.0\DigitalDust-Publicized.dll</HintPath>
+        </Reference>
+        <Reference Include="LabApi, Version=2.0.0.0, Culture=neutral, processorArchitecture=Amd64">
+          <HintPath>packages\Northwood.LabAPI.2.0.0-beta.2\lib\net48\LabApi.dll</HintPath>
+        </Reference>
+        <Reference Include="Northwood.SCPSL">
+          <HintPath>$(EXILED_REFERENCES)\15.0\Northwood.SCPSL.dll</HintPath>
         </Reference>
         <Reference Include="System"/>
         <Reference Include="System.Core"/>
         <Reference Include="System.Data"/>
         <Reference Include="UnityEngine.CoreModule">
           <HintPath>$(EXILED_REFERENCES)\UnityEngine.CoreModule.dll</HintPath>
+        </Reference>
+        <Reference Include="YamlDotNet, Version=11.0.0.0, Culture=neutral, PublicKeyToken=ec19458f3c15af5e, processorArchitecture=MSIL">
+          <HintPath>packages\YamlDotNet.11.0.1\lib\net45\YamlDotNet.dll</HintPath>
         </Reference>
     </ItemGroup>
     <ItemGroup>
@@ -71,6 +74,10 @@
         <Compile Include="Patches\MecRemoveUnused.cs" />
         <Compile Include="Patches\MecUpdate.cs" />
         <Compile Include="Properties\AssemblyInfo.cs"/>
+    </ItemGroup>
+    <ItemGroup>
+      <None Include="App.config" />
+      <None Include="packages.config" />
     </ItemGroup>
     <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets"/>
     <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
