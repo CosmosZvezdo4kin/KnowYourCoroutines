@@ -1,4 +1,4 @@
-<img src="./.github/img/know_your_coroutines_logo.png" width="30%">
+<img src="https://github.com/CosmosZvezdo4kin/KnowYourCoroutines/blob/master/.github/img/know_your_coroutines_logo.png?raw=true" width="30%">
 
 # KnowYourCoroutines
 This is a simple plugin for LabAPI that adds some useful commands for debugging MEC coroutines, fixes bugs in the MEC library, and allows you to track coroutine exceptions
@@ -47,13 +47,13 @@ The config is located at `LabAPI/configs/.../KnowYourCoroutines/config.yml`
 > 
 > Use `coroutines list <category here>`
 >
-> <img src="./.github/img/coroutine_id.png" width="100%">
+> <img src="https://github.com/CosmosZvezdo4kin/KnowYourCoroutines/blob/master/.github/img/coroutine_id.png?raw=true" width="100%">
 
 > **How to find out the name of the coroutine method from the `CancelWith` method ?** 
 > 
 > Use `coroutines list <category here> true`
 > 
-> <img src="./.github/img/coroutine_list.png" width="100%">
+> <img src="https://github.com/CosmosZvezdo4kin/KnowYourCoroutines/blob/master/.github/img/coroutine_list.png?raw=true" width="100%">
 
 > **What is this plugin for ?**
 > 
