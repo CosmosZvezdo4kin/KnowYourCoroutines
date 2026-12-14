@@ -2,7 +2,10 @@
 
 # KnowYourCoroutines
 This is a simple plugin for LabAPI that adds some useful commands for debugging MEC coroutines, fixes bugs in the MEC library, and allows you to track coroutine exceptions
-> **⚠️ Warning:** Familiarize yourself with the principles of MEC coroutines before using the plugin
+
+> [!WARNING]
+> Familiarize yourself with the principles of MEC coroutines before using the plugin
+
 # Installation
 Put plugin dll from [releases](https://github.com/CosmosZvezdo4kin/KnowYourCoroutines/releases/latest) in `LabAPI/plugins/...`
 
